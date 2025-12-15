@@ -1,0 +1,36 @@
+body{
+background-color: black;
+margin: 20px !important;
+padding: 0;
+}
+
+.nav-link {
+  color: white;
+  text-transform: capitalize !important;
+}
+
+.nav-link.active {
+  background: #2196f3;
+  color: black !important;
+}
+
+.custom-table {
+  border: 1px solid white;
+}
+
+.custom-table td,
+.custom-table th {
+  border: 1px solid white !important;
+  text-align: center;
+  padding: 15px !important;
+}
+
+.custom-table thead th {
+  background: grey !important;
+  color: black !important;
+  font-weight: bold;
+}
+
+.custom-table tbody td {
+  color: white !important;
+}
